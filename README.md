@@ -105,6 +105,7 @@ Compiled and verified from 32 source documents in the *DrRoad Knowledge Base · 
 ## Research Agents, Frameworks & Platforms
 
 - **[Gen-Verse/ScienceBuddy-RSI](https://github.com/Gen-Verse/ScienceBuddy-RSI)** — Interactive scientific workspace featuring recursive-in-recursive self-improvement (harness evolution + model reinforcement learning) with 224 tools across 22 modules. MIT. arXiv:2609.17523. Site: [science-buddy.io](http://science-buddy.io).
+- **[HuggingMath/theorem-os](https://github.com/HuggingMath/theorem-os)** — Lean 4 research workbench and Linux CLI for inspecting proof candidates and checking them against the original formal statements. AGPL-3.0-only. 2★. [Browser exercise](https://app.theoremos.top/practice.html?lang=en).
 - **WorkBuddy** — Desktop AI-agent workbench hosting modular scientific research skill packs. Product platform (no standalone open-source repository).
 - **[Intern·Duanyan (书生·端砚) "Inkdot Plan"](https://discovery.intern-ai.org.cn)** — Shanghai AI Laboratory scientific discovery platform aggregating 10 frontier research models under a unified endpoint (OpenAI, Anthropic, and Responses protocols).
 - **SciOmni.Ai & EarthLink** — Multi-disciplinary cross-frontier scientific computing platform and the EarthLink climate multi-agent system built on ESMValTool and CMIP6 data. Platform / system (no standalone single repository).

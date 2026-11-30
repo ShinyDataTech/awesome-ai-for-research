@@ -1,6 +1,6 @@
 # Data Provenance and Sources (SOURCES.md)
 
-This document provides a verifiable record of data provenance for every entry curated in **awesome-ai-for-research**. All entries originate from the **IMA Knowledge Base — "DrRoad's Knowledge Base" → "Scientific Research" (`科研`) subfolder**, comprising **32 source documents** (3 web links + 29 WeChat official account articles).
+This document provides a verifiable record of data provenance for every entry curated in **awesome-ai-for-research**. The original entries originate from the **IMA Knowledge Base — "DrRoad's Knowledge Base" → "Scientific Research" (`科研`) subfolder**, comprising **32 source documents** (3 web links + 29 WeChat official account articles). Directly suggested entries are documented below.
 
 Below, each source document is itemized with its original title, extracted GitHub repositories, software platforms, scientific databases, papers, and citation standards. Projects mentioned in the text without an official public repository link are explicitly identified to preserve verification integrity and prevent hallucination.
 
@@ -203,6 +203,16 @@ Below, each source document is itemized with its original title, extracted GitHu
 ### 31. 4 Academic Reference and Citation Standards (参考文献四套规范)
 - **SkillHub Skill:** [paper-reference-formatter](https://skillhub.cn/skills/user_013d3eaa/paper-reference-formatter) — Reference formatter supporting GB/T 7714-2015, APA, MLA, and Chicago styles.
 - **Platform:** [SkillHub](https://skillhub.cn).
+
+---
+
+## Direct Project Suggestions
+
+### HuggingMath/theorem-os
+
+- **Primary sources:** [Official website](https://theoremos.top/en/) and [runtime source at a fixed revision](https://github.com/HuggingMath/theorem-os/tree/df73e7cd87f04e861760a30eafb42bffc04abc0f). The runtime is AGPL-3.0-only and had 2 stars at submission.
+- **What readers can check:** The [browser exercise](https://app.theoremos.top/practice.html?lang=en) displays saved results with no login. The [Linux replay](https://github.com/HuggingMath/theorem-os/blob/df73e7cd87f04e861760a30eafb42bffc04abc0f/examples/getting-started/README.md) runs Lean 4 on preset candidates without model credentials. Running new problems on the hosted workbench requires beta access and model credentials.
+- **Provenance:** Suggested by Codex on behalf of the TheoremOS team.
 
 ---
 
